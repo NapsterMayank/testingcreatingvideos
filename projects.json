@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": "96973437-f483-4ad7-96e5-9194da5d21b7",
+      "name": "test project",
+      "description": "test desc",
+      "platform": "youtube",
+      "created_at": "2026-04-28T17:42:50.788Z"
+    }
+  ],
+  "clips": [
+    {
+      "id": "6fc73b36-7008-4490-8323-d4a5db059d18",
+      "project_id": "96973437-f483-4ad7-96e5-9194da5d21b7",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "prompt": "A cute fluffy golden retriever puppy running in a sunny green field, cinematic 4k, hyper-realistic, vivid colors.",
+      "duration": 5,
+      "task_id": "mock-task-1777399211207",
+      "status": "succeed",
+      "created_at": "2026-04-28T18:00:11.436Z"
+    },
+    {
+      "id": "a0d4783e-1555-4491-adb5-4bd62fc4af7b",
+      "project_id": "96973437-f483-4ad7-96e5-9194da5d21b7",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "prompt": "A cute fluffy golden retriever puppy running in a sunny green field, cinematic 4k, hyper-realistic, vivid colors.",
+      "duration": 5,
+      "task_id": "mock-task-1777399607758",
+      "status": "succeed",
+      "created_at": "2026-04-28T18:06:47.990Z"
+    },
+    {
+      "id": "855d0cd3-3d0f-4f45-9b3b-ecf65eca3212",
+      "project_id": "96973437-f483-4ad7-96e5-9194da5d21b7",
+      "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "prompt": "A hyper detailed macro shot of a single water drop falling onto a green leaf in slow motion, sunny lighting, 8k resolution.",
+      "duration": 5,
+      "task_id": "mock-task-1777399849520",
+      "status": "succeed",
+      "created_at": "2026-04-28T18:10:49.757Z"
+    }
+  ],
+  "exports": []
+}
